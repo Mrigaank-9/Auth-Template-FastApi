@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Alembic
+alembic.ini
+migrations/
+# If you want to version control migrations, remove the above line
+
+# Environment variables
+.env
+
+# Pytest
+.cache/
+.pytest_cache/
+
+# MySQL/PostgreSQL temp files (if any)
+*.sqlite3
+
+# FastAPI / Uvicorn
+*.pid
+*.sock
+
+# Others
+*.egg-info/
+dist/
+build/
